@@ -1,0 +1,8 @@
+{
+  "name": "Монгол Малчин",
+  "description": "Монгол малчдын уламжлалт ахуй, таван хошуу мал, дөрвөн улирлын нүүдэл, ёс заншил, мэдлэгийн сан болон 2D пиксел тоглоомтой танин мэдэхүйн цахим аялал.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
